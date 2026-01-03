@@ -45,18 +45,19 @@ Sistem ini mengimplementasikan Fuzzy Logic Mamdani untuk menilai risiko kredit d
 10. main()                     # Fungsi utama pengendali
 ```
 
-### **FUNGSI UTAMA STUDI KASUS DUA (RPENERIMA BEASISWA):**
+### **FUNGSI UTAMA STUDI KASUS DUA (PENERIMA BEASISWA):**
 ```python
-1. read_excel_file()           # Membaca data dari file Excel
-2. fuzzify_gaji()              # Fuzzifikasi variabel Gaji
-3. fuzzify_persentase()        # Fuzzifikasi variabel Persentase
-4. fuzzy_inference()           # Inferensi fuzzy (9 aturan)
-5. aggregate_rules()           # Agregasi hasil inferensi
-6. defuzzify_centroid()        # Defuzzifikasi metode Centroid
-7. calculate_risk_score()      # Hitung skor risiko per data
-8. process_all_data()          # Proses semua data
-9. save_to_excel()             # Simpan hasil ke Excel
-10. main()                     # Fungsi utama pengendali
+1. read_excel_file()          # Membaca data mahasiswa dari file Excel/CSV
+2. fuzzify_ipk()              # Fuzzifikasi variabel IPK (Cukup & Bagus)
+3. fuzzify_toefl()            # Fuzzifikasi variabel TOEFL (Menengah & Tinggi)
+4. fuzzify_penghasilan()      # Fuzzifikasi variabel Penghasilan (Kecil, Sedang, Besar)
+5. fuzzy_inference()          # Inferensi fuzzy (Menerapkan aturan beasiswa)
+6. aggregate_rules()          # Agregasi hasil inferensi (Metode MAX)
+7. defuzzify_centroid()       # Defuzzifikasi metode Centroid (Nilai tegas)
+8. calculate_eligibility()    # Hitung skor kelayakan per data mahasiswa
+9. process_all_data()         # Proses semua data dari dataset
+10. save_to_excel()           # Simpan hasil perankingan ke Excel
+11. main()                    # Fungsi utama pengendali alur program
 ```
 
 ### **ALUR PROGRAM:**
